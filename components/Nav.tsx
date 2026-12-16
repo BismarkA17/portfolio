@@ -4,8 +4,8 @@ import { usePathname } from "next/navigation";
 import { site } from "@/lib";
 
 const links = [
+  { href: "/homelab", label: "Home lab" },
   { href: "/pulsewatch", label: "PulseWatch" },
-  { href: "/analytics", label: "Analytics" },
   { href: "/now", label: "Now" },
   { href: "/ideas", label: "Ideas" },
 ];
