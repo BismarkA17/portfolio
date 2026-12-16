@@ -65,7 +65,7 @@ export default function Home() {
             <h3 className="display h-s" style={{ marginTop: 8 }}>PulseWatch</h3>
             <p className="body" style={{ marginTop: 12, maxWidth: 420, fontSize: 18 }}>
               Watches a live service on AWS, raises an incident when something looks wrong, and tracks it from open to
-              resolved. It caught 96.9% of test faults and never lost a message, even when I crashed parts of it on purpose.
+              resolved. Over 66 days it caught 96.8% of test faults and never lost a message, even when I crashed parts of it on purpose.
             </p>
           </div>
           <More href="/pulsewatch">Learn more</More>

@@ -8,7 +8,7 @@ import { site } from "@/lib";
 
 export const metadata: Metadata = {
   title: "PulseWatch",
-  description: "Real-time anomaly detection and alerting pipeline. 96.9% of injected spikes caught, 0.21% false positives, zero messages lost.",
+  description: "Real-time anomaly detection and alerting pipeline. 96.8% of 340,282 injected spikes caught over 66 days on AWS, 0.19% false positives, zero messages lost.",
 };
 
 // Illustration only: a calm baseline with three spikes. The live version
@@ -89,17 +89,17 @@ export default function PulseWatch() {
       </section>
 
       <section className="wrap section" style={{ textAlign: "center" }}>
-        <p className="lede" style={{ fontSize: "clamp(20px, 2.6vw, 28px)" }}>Out of 4,812 spikes injected over 22.7 hours,</p>
-        <div className="giant" style={{ marginTop: 8 }}><CountUp to={96.9} decimals={1} suffix="%" duration={1800} /></div>
-        <p className="lede" style={{ marginTop: 16, fontSize: "clamp(20px, 2.6vw, 28px)" }}>were caught. That’s 4,664 alerts that mattered.</p>
+        <p className="lede" style={{ fontSize: "clamp(20px, 2.6vw, 28px)" }}>Out of 340,282 spikes injected over 66 days,</p>
+        <div className="giant" style={{ marginTop: 8 }}><CountUp to={96.8} decimals={1} suffix="%" duration={1800} /></div>
+        <p className="lede" style={{ marginTop: 16, fontSize: "clamp(20px, 2.6vw, 28px)" }}>were caught. That’s 329,408 alerts that mattered.</p>
         <div style={{ margin: "96px auto 0", maxWidth: 820, display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 48, textAlign: "left" }}>
           <div>
-            <div className="big-n"><CountUp to={244668} /></div>
-            <p className="body" style={{ marginTop: 8 }}>readings streamed and scored on a live AWS server.</p>
+            <div className="big-n"><CountUp to={16983495} /></div>
+            <p className="body" style={{ marginTop: 8 }}>readings streamed and scored on a live AWS server, nonstop from October to December.</p>
           </div>
           <div>
-            <div className="big-n"><CountUp to={0.21} decimals={2} suffix="%" /></div>
-            <p className="body" style={{ marginTop: 8 }}>of normal readings flagged by mistake. 496 out of 239,856.</p>
+            <div className="big-n"><CountUp to={0.19} decimals={2} suffix="%" /></div>
+            <p className="body" style={{ marginTop: 8 }}>of normal readings flagged by mistake. 32,045 out of 16.6 million.</p>
           </div>
         </div>
       </section>
@@ -173,7 +173,7 @@ export default function PulseWatch() {
         </div>
       </section>
 
-      <Footer left="PulseWatch · measured October 2026" />
+      <Footer left="PulseWatch · measured October to December 2026" />
     </>
   );
 }
