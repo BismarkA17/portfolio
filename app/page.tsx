@@ -47,8 +47,8 @@ export default function Home() {
               <div className="label" style={{ marginTop: 4 }}>staff accounts in Active Directory</div>
             </div>
             <div>
-              <div className="stat-n"><CountUp to={6} /></div>
-              <div className="label" style={{ marginTop: 4 }}>tickets fixed and written up</div>
+              <div className="stat-n"><CountUp to={5} /></div>
+              <div className="label" style={{ marginTop: 4 }}>departments with their own access</div>
             </div>
             <div>
               <div className="stat-n"><CountUp to={2} /></div>

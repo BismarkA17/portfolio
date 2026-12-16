@@ -122,8 +122,8 @@ export default function HomeLab() {
             <p className="body" style={{ marginTop: 8 }}>staff accounts across Sales, Finance, HR, IT and Operations.</p>
           </div>
           <div>
-            <div className="big-n"><CountUp to={6} /></div>
-            <p className="body" style={{ marginTop: 8 }}>support tickets reproduced, fixed and written up so far.</p>
+            <div className="big-n"><CountUp to={2} /></div>
+            <p className="body" style={{ marginTop: 8 }}>sites, an office and a branch, joined into one network.</p>
           </div>
           <div>
             <div className="big-n"><CountUp to={5} /></div>
